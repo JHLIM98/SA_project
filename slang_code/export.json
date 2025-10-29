@@ -1,0 +1,190 @@
+{
+  "hierarchy": {
+    "top_instances": [
+      {
+        "children": [
+          {
+            "children": [],
+            "conns": [
+              {
+                "expr": "a",
+                "port": "a"
+              },
+              {
+                "expr": "b",
+                "port": "b"
+              },
+              {
+                "expr": "y1",
+                "port": "y"
+              }
+            ],
+            "inst": "u_add1",
+            "module": "adder",
+            "path": "top.u_add1"
+          },
+          {
+            "children": [],
+            "conns": [
+              {
+                "expr": "y1",
+                "port": "a"
+              },
+              {
+                "expr": "c",
+                "port": "b"
+              },
+              {
+                "expr": "y",
+                "port": "y"
+              }
+            ],
+            "inst": "u_add2",
+            "module": "adder",
+            "path": "top.u_add2"
+          }
+        ],
+        "inst": "top",
+        "module": "top",
+        "path": "top"
+      }
+    ]
+  },
+  "modules": {
+    "modules": {
+      "adder": {
+        "always_ff_assigns": [],
+        "assigns": [
+          {
+            "lhs": "y",
+            "rhs": "a + b"
+          }
+        ],
+        "locals": [
+          {
+            "name": "y2",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          }
+        ],
+        "params": [],
+        "ports": [
+          {
+            "dir": "input",
+            "name": "a",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          },
+          {
+            "dir": "input",
+            "name": "b",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          },
+          {
+            "dir": "output",
+            "name": "y",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          }
+        ]
+      },
+      "top": {
+        "always_ff_assigns": [],
+        "assigns": [],
+        "locals": [
+          {
+            "name": "y1",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          }
+        ],
+        "params": [],
+        "ports": [
+          {
+            "dir": "input",
+            "name": "clk",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              1
+            ]
+          },
+          {
+            "dir": "input",
+            "name": "a",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          },
+          {
+            "dir": "input",
+            "name": "b",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          },
+          {
+            "dir": "input",
+            "name": "c",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          },
+          {
+            "dir": "output",
+            "name": "y",
+            "signed": false,
+            "state": "4state",
+            "type": "logic",
+            "varies": false,
+            "width_values": [
+              8
+            ]
+          }
+        ]
+      }
+    },
+    "schema_version": "0.1"
+  },
+  "schema_version": "0.1"
+}
